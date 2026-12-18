@@ -1,0 +1,62 @@
+test_air_pen_toggle_no_hold_needed (test_gesture_logic.GestureLogicTests.test_air_pen_toggle_no_hold_needed) ... ok
+test_air_pen_tracking_loss_no_reconnect_line (test_gesture_logic.GestureLogicTests.test_air_pen_tracking_loss_no_reconnect_line) ... ok
+test_distant_clicks_are_not_grouped (test_gesture_logic.GestureLogicTests.test_distant_clicks_are_not_grouped) ... ok
+test_drag_hold_then_release (test_gesture_logic.GestureLogicTests.test_drag_hold_then_release) ... ok
+test_lost_hand_does_not_click_and_releases_drag (test_gesture_logic.GestureLogicTests.test_lost_hand_does_not_click_and_releases_drag) ... ok
+test_noise_does_not_register (test_gesture_logic.GestureLogicTests.test_noise_does_not_register) ... ok
+test_one_euro_filters_and_resets (test_gesture_logic.GestureLogicTests.test_one_euro_filters_and_resets) ... ok
+test_palm_normalized_and_safe_border (test_gesture_logic.GestureLogicTests.test_palm_normalized_and_safe_border) ... ok
+test_pinch_hysteresis (test_gesture_logic.GestureLogicTests.test_pinch_hysteresis) ... ok
+test_right_click (test_gesture_logic.GestureLogicTests.test_right_click) ... ok
+test_scroll_does_not_trigger_open_fingers (test_gesture_logic.GestureLogicTests.test_scroll_does_not_trigger_open_fingers) ... ok
+test_single_click_is_immediate_on_release (test_gesture_logic.GestureLogicTests.test_single_click_is_immediate_on_release) ... ok
+test_three_taps_are_three_not_six_clicks (test_gesture_logic.GestureLogicTests.test_three_taps_are_three_not_six_clicks) ... ok
+test_two_taps_are_two_events_not_three (test_gesture_logic.GestureLogicTests.test_two_taps_are_two_events_not_three) ... ok
+test_ambiguous_near_simultaneous_pinches_do_not_click (test_optimization.OptimizedTests.test_ambiguous_near_simultaneous_pinches_do_not_click) ... ok
+test_double_tap_reuses_first_exact_position (test_optimization.OptimizedTests.test_double_tap_reuses_first_exact_position) ... ok
+test_fist_thumb_repeater_is_rate_limited (test_optimization.OptimizedTests.test_fist_thumb_repeater_is_rate_limited) ... ok
+test_new_settings_sanitized_and_migrated (test_optimization.OptimizedTests.test_new_settings_sanitized_and_migrated) ... ok
+test_right_pinch_no_accidental_double (test_optimization.OptimizedTests.test_right_pinch_no_accidental_double) ... ok
+test_ring_pinch_is_one_double_click (test_optimization.OptimizedTests.test_ring_pinch_is_one_double_click) ... ok
+test_two_finger_gesture_does_not_trigger_with_one_finger (test_optimization.OptimizedTests.test_two_finger_gesture_does_not_trigger_with_one_finger) ... ok
+test_two_finger_pose_and_scroll_motion (test_optimization.OptimizedTests.test_two_finger_pose_and_scroll_motion) ... ok
+test_zoom_inward_motion (test_optimization.OptimizedTests.test_zoom_inward_motion) ... ok
+test_zoom_requires_deliberate_pose (test_optimization.OptimizedTests.test_zoom_requires_deliberate_pose) ... ok
+test_zoom_requires_dwell_and_motion_and_resets (test_optimization.OptimizedTests.test_zoom_requires_dwell_and_motion_and_resets) ... ok
+test_calibration_good_and_bad_samples (test_features.FeatureTests.test_calibration_good_and_bad_samples) ... ok
+test_invalid_settings_are_sanitized (test_features.FeatureTests.test_invalid_settings_are_sanitized) ... ok
+test_pose_requires_three_training_samples (test_features.FeatureTests.test_pose_requires_three_training_samples) ... ok
+test_pose_translation_invariant (test_features.FeatureTests.test_pose_translation_invariant) ... ok
+test_random_scribble_unchanged (test_features.FeatureTests.test_random_scribble_unchanged) ... ok
+test_segment_distance (test_features.FeatureTests.test_segment_distance) ... ok
+test_smart_shape_ellipse (test_features.FeatureTests.test_smart_shape_ellipse) ... ok
+test_smart_shape_line (test_features.FeatureTests.test_smart_shape_line) ... ok
+test_smart_shape_rectangle (test_features.FeatureTests.test_smart_shape_rectangle) ... ok
+test_store_defaults_profiles_and_reload (test_features.FeatureTests.test_store_defaults_profiles_and_reload) ... ok
+test_commands_are_mapped (test_voice_fix.VoiceFixTests.test_commands_are_mapped) ... ok
+test_https_endpoint_is_used (test_voice_fix.VoiceFixTests.test_https_endpoint_is_used) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.004s
+
+OK
+
+
+VOICE TOGGLE UPGRADE (2026-11-12)
+- New continuous voice ON/OFF switch replaces the one-shot UI button.
+- ContinuousVoiceListener keeps the mic open for repeated commands while ON.
+- OFF cancels audio capture and stale commands; closing app stops listening.
+- UI tested under headless Xvfb with fake microphone callbacks.
+- Automated suite: 42 tests passed (features, gestures, optimizations, voice, toggle).
+- Actual Windows + real-microphone audio testing was not possible in this container.
+
+FINAL COMPETITION EDITION — 2026-11-16
+- Python unittest discover: 48/48 passed.
+- Node gesture-core tests: 7/7 passed.
+- All Python source compiled, app.js syntax validated, static DOM IDs resolved.
+- ICO contains 16, 24, 32, 48, 64, 128 and 256 px icons.
+- Added regression tests for selected-hand zoom, unrelated hands, scroll jitter,
+  stationary zoom, offline voice setting and mocked local transcription.
+- No Windows build/runtime, real webcam or microphone available here.
+- Browser UI launch was blocked by the environment; no live browser UI claim.
+- BUILD_EXE.bat prepares the Windows EXE; the supplied archive is source-only.

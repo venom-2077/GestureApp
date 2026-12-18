@@ -1,0 +1,27 @@
+Gesture App — FINAL COMPETITION EDITION
+=======================================
+
+1) فك الضغط بالكامل في فولدر جديد.
+2) لازم Windows 10/11 و Python 3.12 (64-bit).
+3) لو هدفك EXE: اضغط BUILD_EXE.bat مرة واحدة (مع إنترنت). يثبت المكتبات ويختبر الكود ويبني dist\GestureApp.exe ويعمل اختصار على سطح المكتب.
+4) بعد نجاح البناء افتح dist\GestureApp.exe مباشرة. أو لتشغيل المصدر: install.bat ثم START.bat. مش محتاج VS Code.
+5) داخل البرنامج: START CAMERA ثم ENABLE.
+6) اختبر TEST CLICK، وبعدها OPEN AIR DRAWING BOARD.
+7) لو الكليك مش ثابت: ADVANCED SETTINGS ثم CALIBRATE.
+8) لو عايز تحكمات الصوت/العروض/ويندوز: CONTROL CENTER.
+9) اعمل اختصار سطح المكتب من CREATE_DESKTOP_SHORTCUT.bat.
+10) الـ ZIP يحتوي المصدر وأداة البناء، وليس ملف EXE مُجمّعًا مسبقًا. البناء والاختبار الحقيقي مطلوبان على Windows.
+
+الأمان: ESC يوقف الحركة والصوت. عند Enable افتح إيدك مرة لتسليح الكليك. اختبر داخل نافذة غير مهمة.
+
+ملف README_AR.md فيه كل المميزات والتعليمات والحدود.
+الويب التجريبي منفصل في web/gesture_control_web.
+
+
+v4 جديد: Right Click (إبهام+وسطى)، Double Click (إبهام+بنصر)،
+Scroll سلس (السبابة+الوسطى مرفوعتان وتحريك الإيد فوق/تحت)،
+Zoom (إيدين، سبابة واحدة في كل إيد وتحريكهم بعيد/قريب).
+اختبر الإشارات من DEMO / COMPETITION DEMO. افتح الإيد بعد التمرير أو الزوم لتفعيل الكليك من جديد.
+لو ال Zoom حساس: زود Zoom distance per step من TUNING.
+لو عايز تعطل التمرير بإصبعين: اقفل Two-finger scroll.
+RUN_TESTS.bat يشغل اختبارات الإشارات والإعدادات والفويس بدون كاميرا.
